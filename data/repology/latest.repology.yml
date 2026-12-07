@@ -1,3 +1,17 @@
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: textql
+  binnames:
+    - textql
+  visiblename: textql
+  version: 2.0.3
+  origversion: 2.0.3-5
+  status: newest
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: aur
   srcname: textql-git
   binname: textql-git
@@ -108,20 +122,6 @@
     - czchen@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: textql
-  binnames:
-    - textql
-  visiblename: textql
-  version: 2.0.3
-  origversion: 2.0.3-5
-  status: newest
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: freebsd
   srcname: textproc/textql
   binname: textql
@@ -193,6 +193,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: textql
+  visiblename: textql
+  version: unstable-2021-07-06
+  origversion: null
+  status: outdated
+  summary: Execute SQL against structured text like CSV or TSV
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: textql
   visiblename: textql
   version: unstable-2021-07-06
