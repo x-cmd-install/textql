@@ -14,13 +14,13 @@ x install textql
 
 ## Code insight
 
-Total: **6,563** lines of code across **35** files in the top 5 languages.
+Total: **6,754** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,414 | 551 | 418 | 30 |
+| Go | 5,592 | 560 | 431 | 30 |
 | Happy | 969 | 0 | 89 | 1 |
-| Html | 109 | 7 | 21 | 1 |
+| Html | 122 | 7 | 22 | 1 |
 | Makefile | 38 | 0 | 18 | 2 |
 | Sh | 18 | 1 | 1 | 1 |
 
@@ -32,39 +32,39 @@ Total: **6,563** lines of code across **35** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.1.0` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Latest**: `v2.2.0` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 9,088 · **Forks**: 294 · **Open issues**: 93 · **Contributors**: 25
+- **Stars**: 9,097 · **Forks**: 294 · **Open issues**: 93 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 32 · **Open PRs**: 2 · **Closed issues**: 84 · **Open issues**: 9 · **Commits**: 173
+- **Releases**: 2 · **Merged PRs**: 33 · **Open PRs**: 1 · **Closed issues**: 87 · **Open issues**: 6 · **Commits**: 180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 1 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-21 | 1 | 1 | 2 | 0 | 0 | 11 |
-| 90d | 2026-09-21 | 1 | 1 | 2 | 0 | 0 | 11 |
-| last180d | 2026-06-23 | 1 | 1 | 2 | 0 | 0 | 11 |
-| 360d | 2025-12-25 | 1 | 1 | 2 | 0 | 0 | 11 |
-| last720d | 2024-12-30 | 1 | 1 | 2 | 1 | 0 | 11 |
+| 30d | 2026-11-21 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-22 | 2 | 2 | 1 | 0 | 0 | 17 |
+| 90d | 2026-09-22 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-24 | 2 | 2 | 1 | 0 | 0 | 17 |
+| 360d | 2025-12-26 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last720d | 2024-12-31 | 2 | 2 | 1 | 1 | 0 | 18 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/dinedal/textql/releases/download/v2.1.0/checksums.txt) | 491 B | `other` |
-| [textql_2.1.0_darwin_amd64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.1.0/textql_2.1.0_darwin_amd64.tar.gz) | 5.7 MiB | `native/darwin/x64` |
-| [textql_2.1.0_darwin_arm64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.1.0/textql_2.1.0_darwin_arm64.tar.gz) | 5.2 MiB | `native/darwin/arm64` |
-| [textql_2.1.0_linux_amd64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.1.0/textql_2.1.0_linux_amd64.tar.gz) | 5.5 MiB | `native/linux/x64` |
-| [textql_2.1.0_linux_arm64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.1.0/textql_2.1.0_linux_arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [textql_2.1.0_windows_amd64.zip](https://github.com/dinedal/textql/releases/download/v2.1.0/textql_2.1.0_windows_amd64.zip) | 5.9 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/dinedal/textql/releases/download/v2.2.0/checksums.txt) | 491 B | `other` |
+| [textql_2.2.0_darwin_amd64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.2.0/textql_2.2.0_darwin_amd64.tar.gz) | 5.7 MiB | `native/darwin/x64` |
+| [textql_2.2.0_darwin_arm64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.2.0/textql_2.2.0_darwin_arm64.tar.gz) | 5.2 MiB | `native/darwin/arm64` |
+| [textql_2.2.0_linux_amd64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.2.0/textql_2.2.0_linux_amd64.tar.gz) | 5.5 MiB | `native/linux/x64` |
+| [textql_2.2.0_linux_arm64.tar.gz](https://github.com/dinedal/textql/releases/download/v2.2.0/textql_2.2.0_linux_arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
+| [textql_2.2.0_windows_amd64.zip](https://github.com/dinedal/textql/releases/download/v2.2.0/textql_2.2.0_windows_amd64.zip) | 5.9 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for textql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:59:23Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T07:00:19Z._
