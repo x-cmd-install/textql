@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,104 · **Forks**: 294 · **Open issues**: 93 · **Contributors**: 25
+- **Stars**: 9,107 · **Forks**: 294 · **Open issues**: 93 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 2 | 1 | 0 | 0 | 17 |
-| last60d | 2026-10-27 | 2 | 2 | 1 | 0 | 0 | 17 |
-| 90d | 2026-09-27 | 2 | 2 | 1 | 0 | 0 | 17 |
-| last180d | 2026-06-29 | 2 | 2 | 1 | 0 | 0 | 17 |
-| 360d | 2025-12-31 | 2 | 2 | 1 | 0 | 0 | 17 |
-| last720d | 2025-01-05 | 2 | 2 | 1 | 1 | 0 | 18 |
+| 30d | 2026-11-27 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-28 | 2 | 2 | 1 | 0 | 0 | 17 |
+| 90d | 2026-09-28 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-30 | 2 | 2 | 1 | 0 | 0 | 17 |
+| 360d | 2026-01-01 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last720d | 2025-01-06 | 2 | 2 | 1 | 1 | 0 | 18 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for textql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:12Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:56:37Z._
