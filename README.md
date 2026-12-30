@@ -26,13 +26,13 @@ Total: **6,754** lines of code across **35** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3 / 10**
+Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (2/10) — Found 6/22 approved changesets -- score normalized to 2
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,108 · **Forks**: 294 · **Open issues**: 93 · **Contributors**: 25
+- **Stars**: 9,108 · **Forks**: 295 · **Open issues**: 93 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 33 · **Open PRs**: 1 · **Closed issues**: 87 · **Open issues**: 6 · **Commits**: 180
+- **Releases**: 2 · **Merged PRs**: 33 · **Open PRs**: 2 · **Closed issues**: 87 · **Open issues**: 6 · **Commits**: 180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 2 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 2 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 2 | 2 | 1 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 2 | 2 | 1 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 2 | 2 | 1 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 2 | 2 | 1 | 1 | 0 | 18 |
+| 30d | 2026-11-30 | 2 | 2 | 2 | 0 | 0 | 17 |
+| last60d | 2026-10-31 | 2 | 2 | 2 | 0 | 0 | 17 |
+| 90d | 2026-10-01 | 2 | 2 | 2 | 0 | 0 | 17 |
+| last180d | 2026-07-03 | 2 | 2 | 2 | 0 | 0 | 17 |
+| 360d | 2026-01-04 | 2 | 2 | 2 | 0 | 0 | 17 |
+| last720d | 2025-01-09 | 2 | 2 | 2 | 1 | 0 | 18 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for textql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:19:19Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:44:10Z._
