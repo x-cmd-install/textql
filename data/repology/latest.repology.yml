@@ -1,17 +1,57 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: textql
   binnames:
     - textql
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: textql
+  binnames:
+    - textql
+  visiblename: textql
+  version: 2.0.3
+  origversion: 2.0.3-5
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: main
+  srcname: textql
+  binnames:
+    - textql
+  visiblename: textql
+  version: 2.0.3
+  origversion: 2.0.3-3
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: aur
+  srcname: textql-bin
+  binname: textql-bin
+  visiblename: textql-bin
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Execute SQL against structured text like CSV or TSV
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: textql-git
   binname: textql-git
@@ -32,7 +72,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-3
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -46,7 +86,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -60,7 +100,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -74,7 +114,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -88,7 +128,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -102,7 +142,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -116,7 +156,21 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-3
-  status: newest
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: textql
+  binnames:
+    - textql
+  visiblename: textql
+  version: 2.0.3
+  origversion: 2.0.3-5
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -127,13 +181,20 @@
   binname: textql
   visiblename: textproc/textql
   version: g20210706
-  origversion: g20210706_41
+  origversion: g20210706_42
   status: outdated
   summary: Execute SQL against structured text like CSV or TSV
   maintainers:
     - ume@freebsd.org
   categories:
     - textproc
+- repo: homebrew
+  srcname: textql
+  visiblename: textql
+  version: 2.2.0
+  origversion: null
+  status: newest
+  summary: Execute SQL against structured text like CSV or TSV
 - repo: kali_rolling
   subrepo: main
   srcname: textql
@@ -142,7 +203,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -225,48 +286,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: textql
-  binnames:
-    - textql
-  visiblename: textql
-  version: 2.0.3
-  origversion: 2.0.3-3
-  status: newest
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: textql
-  binnames:
-    - textql
-  visiblename: textql
-  version: 2.0.3
-  origversion: 2.0.3-5
-  status: newest
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: textql
-  binnames:
-    - textql
-  visiblename: textql
-  version: 2.0.3
-  origversion: 2.0.3-5
-  status: newest
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: textql
@@ -275,7 +294,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-3
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -289,7 +308,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -303,7 +322,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -317,7 +336,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -331,7 +350,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -345,7 +364,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-2
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -359,7 +378,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-3
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -373,7 +392,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-4build1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -387,7 +406,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -401,7 +420,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5ubuntu0.24.04.3
-  status: newest
+  status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - czchen@debian.org
@@ -415,7 +434,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -429,7 +448,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -443,7 +462,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build2
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -457,7 +476,7 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build2
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
@@ -471,9 +490,33 @@
   visiblename: textql
   version: 2.0.3
   origversion: 2.0.3-5build2
-  status: newest
+  status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - czchen@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: textql-bin
+  binname: textql-bin
+  visiblename: textql-bin
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Execute SQL against structured text like CSV or TSV
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: textql-git
+  binname: textql-git
+  visiblename: textql-git
+  version: 2.0.3.r48.1d6fef5
+  origversion: 2.0.3.r48.1d6fef5-2
+  status: rolling
+  summary: Execute SQL against structured text like CSV or TSV
+  maintainers:
+    - kr1ss@aur
+  licenses:
+    - MIT
